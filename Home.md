@@ -19,7 +19,7 @@
 - css转译语言 scss / Less
 - js转译语言 coffeescript
 - js转译语言以及字符验证 typescript
-- 前端框架 Angular 1-5 / [Vue 2](https://github.com/buildlove/SkillTree/blob/master/vue%202.md)
+- 前端框架 Angular 1-5 / [Vue 2](https://github.com/buildlove/vuepress-docs/wiki/vue-angular-react)
 - [模块化加载js require.js / sea.js /common.js](https://github.com/buildlove/vuepress-docs/wiki/module-loading-common)
 - js标准 ECMAScript 6
 - svg / canvas
