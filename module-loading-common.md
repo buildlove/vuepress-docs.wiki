@@ -70,3 +70,56 @@ AMD 加载 js 的好处
 
 }));
 ```
+
+## demo
+
+require例子
+
+```
+// html中引用require.js以及配置
+<script type="text/javascript" src="javascripts/require.js"></script>
+<script>
+  require.config({
+    urlArgs: "v=" + (new Date()).getTime()// 给每一个加载的js链接之后添加时间戳,防止插件被缓存。
+    waitSeconds: 0,
+    paths: {
+        'jquery': 'javascripts/jquery.min',
+        'angular': 'javascripts/angular.min',
+        'myjs': 'javascripts/myjs'
+    },
+    shim: {
+        'jquery':{
+            exports: ['jquery']
+        },
+        'angular':{
+            deps : ["jquery"]//依赖jquery
+        },
+        'myjs':{
+            deps : ["jquery", "angular"]//依赖jquery和angular
+        }
+    }
+  })
+<script>
+```
+
+```
+//自定义模块myjs
+define("initMapControll",[
+  "jquery",
+  "angular"
+],  function($,angular){
+  function run{
+    return "AMD"
+  }
+  module.export = {
+    run: run
+  }
+})
+```
+
+```
+//自定义模块的使用
+    require(["myjs"],function(myjs){
+        myjs.run() //打印"AMD"
+    })
+```
