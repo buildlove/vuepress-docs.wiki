@@ -33,7 +33,7 @@ AMD 加载 js 的好处
 
 以下是 require.js 的配置/自定义模块/以及使用的简单例子(以下例子纯属手打, 如果有错误, 无视就好)
 
-[demo](https://github.com/buildlove/SkillTree/blob/master/require-demo.js)
+[demo](https://github.com/buildlove/vuepress-docs/wiki/module-loading-common#demo)
 
 ### CMD
 
