@@ -2,9 +2,8 @@
 
 打开 webstorm 进行设置 (File >> setting >> Languages & Frameworks >> JavaScript >> ECMAScript 6)。
 
-1.作为一个前端, 你肯定已经下载了webstorm, 作为一个优秀的前端
-
-2.你肯定受不了webstorm右边的黑条爬满红的黄的错误
+1.作为一个前端, 你肯定已经下载了 webstorm。 
+2.作为一个优秀前端工程师, 你肯定受不了webstorm右边的黑条爬满红的黄的句法检查错误。
 
 这篇文章只讨论 webstorm 语法检查颜色是 yellow 的报错, 红色的错误直接使程序运行不了, 没啥好说的。 
 
