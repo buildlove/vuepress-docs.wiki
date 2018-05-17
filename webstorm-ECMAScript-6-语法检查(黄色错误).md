@@ -1,8 +1,6 @@
-> 怎么强制自己按照es6的标准编码呢?
-
 打开 webstorm 进行设置 (File >> setting >> Languages & Frameworks >> JavaScript >> ECMAScript 6)。
 
-- 作为一个优秀前端工程师, 你肯定受不了webstorm右边的黑条爬满红的黄的句法检查错误。
+> 当你设置好es6规范之后, 使用webstorm编程, 右边的语法检错几乎没有红色和黄色的报错的时候, 恭喜你, 你已经养成了使用 es6 标准编程的习惯。
 
 - 这篇文章只讨论 webstorm 语法检查颜色是 yellow 的报错, 红色的错误直接使程序运行不了, 你肯定会解决。 
 
